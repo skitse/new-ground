@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Ground for Hevy</title>
+<meta name="description" content="See each lift as land you have taken: every record at every rep count, and when you won it.">
+<meta name="theme-color" content="#eef2f3">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="brand">New Ground <span>for Hevy</span></p>
+  <p id="who"></p>
+  <a id="connect" class="button" href="/auth/login">Connect Hevy</a>
+  <button id="leave" class="quiet" type="button" hidden>Disconnect</button>
+</header>
+<main>
+  <div id="notice" role="status" hidden></div>
+  <section id="view" aria-labelledby="title">
+    <h1 id="title" class="hear"></h1>
+    <div id="stage" tabindex="0" role="group" aria-roledescription="chart" aria-describedby="spoken"></div>
+    <p id="spoken" class="hear"></p>
+    <p id="live" class="hear" aria-live="polite"></p>
+    <div id="time">
+      <button id="play" type="button">Replay</button>
+      <label class="hear" for="date">Date</label>
+      <span id="from"></span>
+      <input id="date" type="range" min="0" max="1000" value="1000">
+      <output id="now" for="date"></output>
+      <button id="save" class="quiet" type="button">Save image</button>
+    </div>
+  </section>
+  <section id="all" aria-labelledby="count">
+    <h2 id="count"></h2>
+    <p id="waiting"></p>
+    <div id="lifts"></div>
+    <button id="more" class="quiet" type="button" hidden></button>
+    <p id="skipped"></p>
+  </section>
+</main>
+<footer>
+  <p>Every number is a set you logged. Warm-up sets are left out and nothing is estimated. Between rep counts the shoreline is only a smooth join.</p>
+  <p>New Ground reads your log once when you connect, then drops its access. The log is drawn in your browser and never stored on a server. Disconnect, or close the tab, and it is gone.</p>
+  <p>An independent companion for Hevy. Not made or endorsed by Hevy. No AI looks at your data.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
